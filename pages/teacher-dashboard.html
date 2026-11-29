@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>داشبورد معلم | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="role-teacher">
+
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="teacher-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل معلم</small></span>
+    </a>
+    <nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link active" href="teacher-dashboard.html" aria-current="page"><span class="i i-home" aria-hidden="true"></span>صفحه اول</a>
+      <a class="nav-link" href="teacher-classes.html"><span class="i i-book" aria-hidden="true"></span>کلاس‌های من</a>
+      <a class="nav-link" href="teacher-grades.html"><span class="i i-clipboard" aria-hidden="true"></span>ثبت نمرات</a>
+      <a class="nav-link" href="teacher-attendance.html"><span class="i i-calcheck" aria-hidden="true"></span>حضور و غیاب</a>
+      <a class="nav-link" href="teacher-homework.html"><span class="i i-file" aria-hidden="true"></span>ثبت تکالیف</a>
+      <a class="nav-link" href="teacher-schedule.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه تدریس</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>داشبورد معلم</h1><p>خلاصه کارهای امروز شما</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar a2">ا</span><span><b>خانم احمدی</b><small>معلم ریاضی</small></span></div>
+      </div>
+    </header>
+
+    <main class="content fade-in">
+<section class="hero"><div><small><span class="i i-user i-sm" aria-hidden="true"></span> معلم</small><h2>سلام خانم احمدی، وقت بخیر</h2><p>امروز ۳ کلاس دارید. برای ثبت حضور و غیاب و نمرات از منوی کناری استفاده کنید.</p></div><div class="hero-tags"><div class="hero-tag"><b>۳</b><span>کلاس</span></div><div class="hero-tag"><b>۸۵</b><span>دانش‌آموز</span></div></div></section><div class="stats"><div class="stat"><span class="ico "><span class="i i-book i-lg" aria-hidden="true"></span></span><div><div class="label">کلاس‌های من</div><div class="value">۳</div><div class="note">کلاس</div></div></div><div class="stat"><span class="ico teal"><span class="i i-users i-lg" aria-hidden="true"></span></span><div><div class="label">کل دانش‌آموزان</div><div class="value">۸۵</div><div class="note">نفر</div></div></div><div class="stat"><span class="ico amber"><span class="i i-clipboard i-lg" aria-hidden="true"></span></span><div><div class="label">نمرات ثبت‌نشده</div><div class="value">۱۲</div><div class="note">مورد</div></div></div><div class="stat"><span class="ico "><span class="i i-file i-lg" aria-hidden="true"></span></span><div><div class="label">تکالیف فعال</div><div class="value">۲</div><div class="note">تکلیف</div></div></div></div><div class="grid split"><section class="card"><div class="card-head"><h2><span class="i i-calendar" aria-hidden="true"></span>کلاس‌های امروز</h2></div><ul class="mini-list"><li><span class="time-pill">۸:۰۰ - ۹:۰۰</span><div class="grow"><b>هشتم الف</b><small>کلاس ۲۰۱</small></div><a class="btn btn-sm btn-ghost" href="teacher-attendance.html">حضور و غیاب</a></li><li><span class="time-pill">۹:۱۵ - ۱۰:۱۵</span><div class="grow"><b>هشتم ب</b><small>کلاس ۲۰۲</small></div><a class="btn btn-sm btn-ghost" href="teacher-attendance.html">حضور و غیاب</a></li><li><span class="time-pill">۱۱:۴۵ - ۱۲:۴۵</span><div class="grow"><b>هفتم الف</b><small>کلاس ۱۰۱</small></div><a class="btn btn-sm btn-ghost" href="teacher-attendance.html">حضور و غیاب</a></li></ul></section><section class="card"><div class="card-head"><h2><span class="i i-megaphone" aria-hidden="true"></span>آخرین اطلاعیه</h2></div><ul class="feed"><li><div class="body"><div class="meta"><strong>جلسه اولیا و مربیان</strong><span>۱۴۰۵/۰۸/۲۰</span></div><p>جلسه عمومی اولیا روز چهارشنبه ساعت ۱۶ در سالن اجتماعات مدرسه برگزار می‌شود.</p></div></li><li><div class="body"><div class="meta"><strong>امتحانات میان‌ترم</strong><span>۱۴۰۵/۰۸/۱۵</span></div><p>برنامه امتحانات میان‌ترم از هفته آینده آغاز می‌شود؛ لطفاً فرزندان خود را برای مطالعه همراهی کنید.</p></div></li></ul></section></div>
+    </main>
+  </div>
+
+</body>
+</html>

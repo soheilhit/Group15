@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>کلاس‌های من | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="role-teacher">
+
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="teacher-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل معلم</small></span>
+    </a>
+    <nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link" href="teacher-dashboard.html"><span class="i i-home" aria-hidden="true"></span>صفحه اول</a>
+      <a class="nav-link active" href="teacher-classes.html" aria-current="page"><span class="i i-book" aria-hidden="true"></span>کلاس‌های من</a>
+      <a class="nav-link" href="teacher-grades.html"><span class="i i-clipboard" aria-hidden="true"></span>ثبت نمرات</a>
+      <a class="nav-link" href="teacher-attendance.html"><span class="i i-calcheck" aria-hidden="true"></span>حضور و غیاب</a>
+      <a class="nav-link" href="teacher-homework.html"><span class="i i-file" aria-hidden="true"></span>ثبت تکالیف</a>
+      <a class="nav-link" href="teacher-schedule.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه تدریس</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>کلاس‌های من</h1><p>کلاس‌هایی که تدریس می‌کنید</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar a2">ا</span><span><b>خانم احمدی</b><small>معلم ریاضی</small></span></div>
+      </div>
+    </header>
+
+    <main class="content fade-in">
+<section class="card"><div class="card-head"><h2><span class="i i-book" aria-hidden="true"></span>کلاس‌های من</h2></div><div class="cards-grid"><div class="mini-card"><div class="top"><span class="avatar a2">ه</span><div><h3>هشتم الف</h3><span class="muted">ریاضی</span></div></div><div class="kv"><span>تعداد دانش‌آموز</span><b>۳۰</b></div><div class="kv"><span>کلاس</span><b>۲۰۱</b></div><div class="kv"><span>روزهای تدریس</span><b>شنبه، دوشنبه</b></div><a class="btn btn-ghost" href="#c8a"><span class="i i-users i-sm" aria-hidden="true"></span> مشاهده دانش‌آموزان</a></div><div class="mini-card"><div class="top"><span class="avatar a3">ه</span><div><h3>هشتم ب</h3><span class="muted">ریاضی</span></div></div><div class="kv"><span>تعداد دانش‌آموز</span><b>۲۷</b></div><div class="kv"><span>کلاس</span><b>۲۰۲</b></div><div class="kv"><span>روزهای تدریس</span><b>یکشنبه، سه‌شنبه</b></div><a class="btn btn-ghost" href="#c8b"><span class="i i-users i-sm" aria-hidden="true"></span> مشاهده دانش‌آموزان</a></div><div class="mini-card"><div class="top"><span class="avatar a4">ه</span><div><h3>هفتم الف</h3><span class="muted">ریاضی</span></div></div><div class="kv"><span>تعداد دانش‌آموز</span><b>۲۸</b></div><div class="kv"><span>کلاس</span><b>۱۰۱</b></div><div class="kv"><span>روزهای تدریس</span><b>دوشنبه، چهارشنبه</b></div><a class="btn btn-ghost" href="#c7a"><span class="i i-users i-sm" aria-hidden="true"></span> مشاهده دانش‌آموزان</a></div></div></section>
+    </main>
+  </div>
+<div class="modal" id="c8a" role="dialog" aria-modal="true" aria-label="دانش‌آموزان هشتم الف"><a class="modal-bg" href="#" aria-label="بستن"></a><div class="modal-card"><a class="icon-btn modal-close" href="#" aria-label="بستن"><span class="i i-x" aria-hidden="true"></span></a><h2>دانش‌آموزان هشتم الف</h2><p>فهرست بخشی از دانش‌آموزان این کلاس</p><div class="table-wrap"><table><thead><tr><th>#</th><th>دانش‌آموز</th></tr></thead><tbody><tr><td>۱</td><td><div class="person"><span class="avatar a2">ع</span><div><b>علی محمدی</b><small>شماره: ۱۴۰۲30</small></div></div></td></tr><tr><td>۲</td><td><div class="person"><span class="avatar a3">س</span><div><b>سارا فرهادی</b><small>شماره: ۱۴۰۲31</small></div></div></td></tr><tr><td>۳</td><td><div class="person"><span class="avatar a4">ا</span><div><b>امیرحسین جعفری</b><small>شماره: ۱۴۰۲32</small></div></div></td></tr><tr><td>۴</td><td><div class="person"><span class="avatar a5">ز</span><div><b>زهرا حسینی</b><small>شماره: ۱۴۰۲33</small></div></div></td></tr><tr><td>۵</td><td><div class="person"><span class="avatar a2">م</span><div><b>مهدی موسوی</b><small>شماره: ۱۴۰۲34</small></div></div></td></tr><tr><td>۶</td><td><div class="person"><span class="avatar a3">ن</span><div><b>نگین کریمی</b><small>شماره: ۱۴۰۲35</small></div></div></td></tr><tr><td>۷</td><td><div class="person"><span class="avatar a4">پ</span><div><b>پارسا رحیمی</b><small>شماره: ۱۴۰۲36</small></div></div></td></tr><tr><td>۸</td><td><div class="person"><span class="avatar a5">ا</span><div><b>الینا رضایی</b><small>شماره: ۱۴۰۲37</small></div></div></td></tr></tbody></table></div></div></div><div class="modal" id="c8b" role="dialog" aria-modal="true" aria-label="دانش‌آموزان هشتم ب"><a class="modal-bg" href="#" aria-label="بستن"></a><div class="modal-card"><a class="icon-btn modal-close" href="#" aria-label="بستن"><span class="i i-x" aria-hidden="true"></span></a><h2>دانش‌آموزان هشتم ب</h2><p>فهرست بخشی از دانش‌آموزان این کلاس</p><div class="table-wrap"><table><thead><tr><th>#</th><th>دانش‌آموز</th></tr></thead><tbody><tr><td>۱</td><td><div class="person"><span class="avatar a2">ز</span><div><b>زهرا حسینی</b><small>شماره: ۱۴۰۲33</small></div></div></td></tr><tr><td>۲</td><td><div class="person"><span class="avatar a3">م</span><div><b>مهدی موسوی</b><small>شماره: ۱۴۰۲34</small></div></div></td></tr><tr><td>۳</td><td><div class="person"><span class="avatar a4">ن</span><div><b>نگین کریمی</b><small>شماره: ۱۴۰۲35</small></div></div></td></tr><tr><td>۴</td><td><div class="person"><span class="avatar a5">پ</span><div><b>پارسا رحیمی</b><small>شماره: ۱۴۰۲36</small></div></div></td></tr><tr><td>۵</td><td><div class="person"><span class="avatar a2">ا</span><div><b>الینا رضایی</b><small>شماره: ۱۴۰۲37</small></div></div></td></tr><tr><td>۶</td><td><div class="person"><span class="avatar a3">ک</span><div><b>کیان صادقی</b><small>شماره: ۱۴۰۲38</small></div></div></td></tr><tr><td>۷</td><td><div class="person"><span class="avatar a4">ه</span><div><b>هستی قاسمی</b><small>شماره: ۱۴۰۲39</small></div></div></td></tr><tr><td>۸</td><td><div class="person"><span class="avatar a5">آ</span><div><b>آرین نوری</b><small>شماره: ۱۴۰۲40</small></div></div></td></tr></tbody></table></div></div></div><div class="modal" id="c7a" role="dialog" aria-modal="true" aria-label="دانش‌آموزان هفتم الف"><a class="modal-bg" href="#" aria-label="بستن"></a><div class="modal-card"><a class="icon-btn modal-close" href="#" aria-label="بستن"><span class="i i-x" aria-hidden="true"></span></a><h2>دانش‌آموزان هفتم الف</h2><p>فهرست بخشی از دانش‌آموزان این کلاس</p><div class="table-wrap"><table><thead><tr><th>#</th><th>دانش‌آموز</th></tr></thead><tbody><tr><td>۱</td><td><div class="person"><span class="avatar a2">پ</span><div><b>پارسا رحیمی</b><small>شماره: ۱۴۰۲36</small></div></div></td></tr><tr><td>۲</td><td><div class="person"><span class="avatar a3">ا</span><div><b>الینا رضایی</b><small>شماره: ۱۴۰۲37</small></div></div></td></tr><tr><td>۳</td><td><div class="person"><span class="avatar a4">ک</span><div><b>کیان صادقی</b><small>شماره: ۱۴۰۲38</small></div></div></td></tr><tr><td>۴</td><td><div class="person"><span class="avatar a5">ه</span><div><b>هستی قاسمی</b><small>شماره: ۱۴۰۲39</small></div></div></td></tr><tr><td>۵</td><td><div class="person"><span class="avatar a2">آ</span><div><b>آرین نوری</b><small>شماره: ۱۴۰۲40</small></div></div></td></tr><tr><td>۶</td><td><div class="person"><span class="avatar a3">م</span><div><b>مهسا احمدی</b><small>شماره: ۱۴۰۲41</small></div></div></td></tr><tr><td>۷</td><td><div class="person"><span class="avatar a4">ع</span><div><b>علی محمدی</b><small>شماره: ۱۴۰۲42</small></div></div></td></tr><tr><td>۸</td><td><div class="person"><span class="avatar a5">س</span><div><b>سارا فرهادی</b><small>شماره: ۱۴۰۲43</small></div></div></td></tr></tbody></table></div></div></div>
+</body>
+</html>

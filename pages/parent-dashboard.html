@@ -2,70 +2,46 @@
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>داشبورد اولیا | پنل اولیا - Group15</title>
-  <!-- وقتی سهیل style.css را آماده کرد، خط زیر را از حالت کامنت دربیاور -->
-  <!-- <link rel="stylesheet" href="../css/style.css"> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>داشبورد اولیا | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/parent.css">
 </head>
-<body>
+<body class="role-parent">
 
-  <aside class="sidebar">
-    <div class="brand">
-      <h2>سامانه مدیریت مدرسه</h2>
-      <span>پنل اولیا</span>
-    </div>
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="parent-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل اولیا</small></span>
+    </a>
     <nav>
-      <ul>
-          <li><a href="parent-dashboard.html" class="active">صفحه اول</a></li>
-          <li><a href="parent-grades.html">نمرات فرزند</a></li>
-          <li><a href="parent-absences.html">غیبت‌ها</a></li>
-          <li><a href="parent-schedule.html">برنامه و تکالیف</a></li>
-          <li><a href="parent-messages.html">پیام به مدرسه</a></li>
-      </ul>
-    </nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link active" href="parent-dashboard.html" aria-current="page"><span class="i i-home" aria-hidden="true"></span>صفحه اول</a>
+      <a class="nav-link" href="parent-grades.html"><span class="i i-chart" aria-hidden="true"></span>نمرات فرزند</a>
+      <a class="nav-link" href="parent-absences.html"><span class="i i-calcheck" aria-hidden="true"></span>غیبت‌ها</a>
+      <a class="nav-link" href="parent-schedule.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه و تکالیف</a>
+      <a class="nav-link" href="parent-messages.html"><span class="i i-message" aria-hidden="true"></span>پیام به مدرسه</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
   </aside>
 
   <div class="main">
     <header class="topbar">
-      <h1>داشبورد اولیا</h1>
-      <div class="user">ولی گرامی: آقای محمد رضایی</div>
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>داشبورد اولیا</h1><p>خلاصه وضعیت فرزند شما</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar a4">م</span><span><b>آقای محمد رضایی</b><small>ولی گرامی</small></span></div>
+      </div>
     </header>
 
-    <main class="content">
-      <section class="card">
-        <h2>اطلاعات فرزند</h2>
-        <div class="info-grid">
-          <div class="info-item"><small>نام و نام خانوادگی</small><strong>علی رضایی</strong></div>
-          <div class="info-item"><small>کلاس</small><strong>هشتم الف</strong></div>
-          <div class="info-item"><small>شماره دانش‌آموزی</small><strong>۱۴۰۲۱۵</strong></div>
-        </div>
-      </section>
-
-      <section class="stats">
-        <div class="stat"><div class="label">معدل کل</div><div class="value">۱۸٫۳۸</div><div class="note">از ۲۰</div></div>
-        <div class="stat"><div class="label">تعداد غیبت</div><div class="value">۳</div><div class="note">روز</div></div>
-        <div class="stat"><div class="label">تعداد تأخیر</div><div class="value">۲</div><div class="note">مورد</div></div>
-        <div class="stat"><div class="label">تکالیف باقی‌مانده</div><div class="value">۴</div><div class="note">تکلیف</div></div>
-      </section>
-
-      <section class="card">
-        <h2>اطلاعیه‌های مدرسه</h2>
-        <ul class="notice-list">
-          <li>
-            <div class="meta"><strong>جلسه اولیا و مربیان</strong><span>۱۴۰۵/۰۸/۲۰</span></div>
-            <p>جلسه عمومی اولیا روز چهارشنبه ساعت ۱۶ در سالن اجتماعات مدرسه برگزار می‌شود.</p>
-          </li>
-          <li>
-            <div class="meta"><strong>امتحانات میان‌ترم</strong><span>۱۴۰۵/۰۸/۱۵</span></div>
-            <p>برنامه امتحانات میان‌ترم از هفته آینده آغاز می‌شود؛ لطفاً فرزندان خود را برای مطالعه همراهی کنید.</p>
-          </li>
-          <li>
-            <div class="meta"><strong>اردوی علمی</strong><span>۱۴۰۵/۰۸/۱۰</span></div>
-            <p>ثبت‌نام اردوی بازدید از موزه علوم تا پایان این هفته انجام می‌شود.</p>
-          </li>
-        </ul>
-      </section>
+    <main class="content fade-in">
+<section class="hero"><div><small><span class="i i-bell i-sm" aria-hidden="true"></span> ولی گرامی</small><h2>سلام آقای رضایی، خوش آمدید</h2><p>وضعیت تحصیلی، حضور و غیاب و اطلاعیه‌های مدرسه علی را از این‌جا دنبال کنید.</p></div><div class="hero-tags"><div class="hero-tag"><b>۱۸٫۳۸</b><span>معدل کل</span></div><div class="hero-tag"><b>۳</b><span>روز غیبت</span></div></div></section><section class="child-card"><span class="avatar lg">ع</span><div class="who"><h2>علی رضایی</h2><p>دانش‌آموز پایه هشتم، مدرسه نمونه Group15</p></div><div class="chips"><div class="chip"><small>کلاس</small><b>هشتم الف</b></div><div class="chip"><small>شماره دانش‌آموزی</small><b>۱۴۰۲۱۵</b></div><div class="chip"><small>رتبه کلاس</small><b>۴ از ۳۰</b></div></div></section><div class="stats"><div class="stat"><span class="ico teal"><span class="i i-award i-lg" aria-hidden="true"></span></span><div><div class="label">معدل کل</div><div class="value">۱۸٫۳۸</div><div class="note">از ۲۰</div></div></div><div class="stat"><span class="ico rose"><span class="i i-calcheck i-lg" aria-hidden="true"></span></span><div><div class="label">تعداد غیبت</div><div class="value">۳</div><div class="note">روز</div></div></div><div class="stat"><span class="ico amber"><span class="i i-clock i-lg" aria-hidden="true"></span></span><div><div class="label">تعداد تأخیر</div><div class="value">۲</div><div class="note">مورد</div></div></div><div class="stat"><span class="ico "><span class="i i-file i-lg" aria-hidden="true"></span></span><div><div class="label">تکالیف باقی‌مانده</div><div class="value">۴</div><div class="note">تکلیف</div></div></div></div><section class="card"><div class="card-head"><h2><span class="i i-megaphone" aria-hidden="true"></span>اطلاعیه‌های مدرسه</h2></div><ul class="feed"><li><div class="body"><div class="meta"><strong>جلسه اولیا و مربیان</strong><span>۱۴۰۵/۰۸/۲۰</span></div><p>جلسه عمومی اولیا روز چهارشنبه ساعت ۱۶ در سالن اجتماعات مدرسه برگزار می‌شود.</p></div></li><li><div class="body"><div class="meta"><strong>امتحانات میان‌ترم</strong><span>۱۴۰۵/۰۸/۱۵</span></div><p>برنامه امتحانات میان‌ترم از هفته آینده آغاز می‌شود؛ لطفاً فرزندان خود را برای مطالعه همراهی کنید.</p></div></li><li><div class="body"><div class="meta"><strong>اردوی علمی</strong><span>۱۴۰۵/۰۸/۱۰</span></div><p>ثبت‌نام اردوی بازدید از موزه علوم تا پایان این هفته انجام می‌شود.</p></div></li></ul></section>
     </main>
   </div>
 

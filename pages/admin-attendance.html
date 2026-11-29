@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>حضور و غیاب | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="role-admin">
+
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="admin-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل مدیریت</small></span>
+    </a>
+    <nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link" href="admin-dashboard.html"><span class="i i-home" aria-hidden="true"></span>داشبورد</a>
+      <a class="nav-link" href="admin-students.html"><span class="i i-users" aria-hidden="true"></span>دانش‌آموزان</a>
+      <a class="nav-link" href="admin-teachers.html"><span class="i i-cap" aria-hidden="true"></span>معلمان</a>
+      <a class="nav-link" href="admin-classes.html"><span class="i i-book" aria-hidden="true"></span>کلاس‌ها و دروس</a>
+      <a class="nav-link" href="admin-grades.html"><span class="i i-clipboard" aria-hidden="true"></span>ثبت نمرات</a>
+      <a class="nav-link active" href="admin-attendance.html" aria-current="page"><span class="i i-calcheck" aria-hidden="true"></span>حضور و غیاب</a>
+      <a class="nav-link" href="admin-exams.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه امتحانات</a>
+      <a class="nav-link" href="admin-announcements.html"><span class="i i-megaphone" aria-hidden="true"></span>اطلاعیه‌ها</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>حضور و غیاب</h1><p>ثبت حضور و غیاب کلاس‌ها</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar ">م</span><span><b>آقای دکتر مرادی</b><small>مدیر مدرسه</small></span></div>
+      </div>
+    </header>
+
+    <main class="content fade-in">
+<div class="stats"><div class="stat"><span class="ico teal"><span class="i i-check i-lg" aria-hidden="true"></span></span><div><div class="label">حاضر</div><div class="value"><span data-count="p">۰</span></div><div class="note">نفر</div></div></div><div class="stat"><span class="ico amber"><span class="i i-clock i-lg" aria-hidden="true"></span></span><div><div class="label">تأخیر</div><div class="value"><span data-count="l">۰</span></div><div class="note">نفر</div></div></div><div class="stat"><span class="ico rose"><span class="i i-x i-lg" aria-hidden="true"></span></span><div><div class="label">غایب</div><div class="value"><span data-count="a">۰</span></div><div class="note">نفر</div></div></div></div><section class="card"><div class="card-head"><h2><span class="i i-calcheck" aria-hidden="true"></span>لیست حضور</h2></div><form data-demo="حضور و غیاب ثبت شد (نمایشی)" data-att><div class="toolbar"><div class="form-grid" style="flex:1;max-width:520px;grid-template-columns:1fr 1fr"><div class="field"><label for="c">کلاس</label><select id="c" name="c"><option>هفتم الف</option><option>هفتم ب</option><option>هشتم الف</option><option>هشتم ب</option><option>نهم الف</option><option>نهم ب</option></select></div><div class="field"><label for="dt">تاریخ</label><input id="dt" name="dt" type="text" placeholder="" value="۱۴۰۵/۰۸/۲۰"></div></div></div><div class="table-wrap"><table><thead><tr><th>#</th><th>دانش‌آموز</th><th>وضعیت</th></tr></thead><tbody><tr><td>۱</td><td><div class="person"><span class="avatar a2">ع</span><div><b>علی رضایی</b><small></small></div></div></td><td><div class="seg" role="radiogroup" aria-label="وضعیت علی رضایی"><label><input type="radio" name="s0" value="p" checked><span class="p">حاضر</span></label><label><input type="radio" name="s0" value="l"><span class="l">تأخیر</span></label><label><input type="radio" name="s0" value="a"><span class="a">غایب</span></label></div></td></tr><tr><td>۲</td><td><div class="person"><span class="avatar a3">س</span><div><b>سارا محمدی</b><small></small></div></div></td><td><div class="seg" role="radiogroup" aria-label="وضعیت سارا محمدی"><label><input type="radio" name="s1" value="p" checked><span class="p">حاضر</span></label><label><input type="radio" name="s1" value="l"><span class="l">تأخیر</span></label><label><input type="radio" name="s1" value="a"><span class="a">غایب</span></label></div></td></tr><tr><td>۳</td><td><div class="person"><span class="avatar a4">ا</span><div><b>امیرحسین کریمی</b><small></small></div></div></td><td><div class="seg" role="radiogroup" aria-label="وضعیت امیرحسین کریمی"><label><input type="radio" name="s2" value="p"><span class="p">حاضر</span></label><label><input type="radio" name="s2" value="l" checked><span class="l">تأخیر</span></label><label><input type="radio" name="s2" value="a"><span class="a">غایب</span></label></div></td></tr><tr><td>۴</td><td><div class="person"><span class="avatar a5">ز</span><div><b>زهرا نوری</b><small></small></div></div></td><td><div class="seg" role="radiogroup" aria-label="وضعیت زهرا نوری"><label><input type="radio" name="s3" value="p" checked><span class="p">حاضر</span></label><label><input type="radio" name="s3" value="l"><span class="l">تأخیر</span></label><label><input type="radio" name="s3" value="a"><span class="a">غایب</span></label></div></td></tr><tr><td>۵</td><td><div class="person"><span class="avatar a2">م</span><div><b>مهدی حسینی</b><small></small></div></div></td><td><div class="seg" role="radiogroup" aria-label="وضعیت مهدی حسینی"><label><input type="radio" name="s4" value="p"><span class="p">حاضر</span></label><label><input type="radio" name="s4" value="l"><span class="l">تأخیر</span></label><label><input type="radio" name="s4" value="a" checked><span class="a">غایب</span></label></div></td></tr><tr><td>۶</td><td><div class="person"><span class="avatar a3">ن</span><div><b>نگین صادقی</b><small></small></div></div></td><td><div class="seg" role="radiogroup" aria-label="وضعیت نگین صادقی"><label><input type="radio" name="s5" value="p" checked><span class="p">حاضر</span></label><label><input type="radio" name="s5" value="l"><span class="l">تأخیر</span></label><label><input type="radio" name="s5" value="a"><span class="a">غایب</span></label></div></td></tr><tr><td>۷</td><td><div class="person"><span class="avatar a4">پ</span><div><b>پارسا فرهادی</b><small></small></div></div></td><td><div class="seg" role="radiogroup" aria-label="وضعیت پارسا فرهادی"><label><input type="radio" name="s6" value="p" checked><span class="p">حاضر</span></label><label><input type="radio" name="s6" value="l"><span class="l">تأخیر</span></label><label><input type="radio" name="s6" value="a"><span class="a">غایب</span></label></div></td></tr><tr><td>۸</td><td><div class="person"><span class="avatar a5">ا</span><div><b>الینا رحیمی</b><small></small></div></div></td><td><div class="seg" role="radiogroup" aria-label="وضعیت الینا رحیمی"><label><input type="radio" name="s7" value="p" checked><span class="p">حاضر</span></label><label><input type="radio" name="s7" value="l"><span class="l">تأخیر</span></label><label><input type="radio" name="s7" value="a"><span class="a">غایب</span></label></div></td></tr></tbody></table></div><div class="form-actions"><button class="btn" type="submit"><span class="i i-check i-sm" aria-hidden="true"></span> ثبت حضور و غیاب</button></div></form></section>
+    </main>
+  </div>
+
+</body>
+</html>

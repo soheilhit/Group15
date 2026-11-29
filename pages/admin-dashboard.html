@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>داشبورد مدیریت | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="role-admin">
+
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="admin-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل مدیریت</small></span>
+    </a>
+    <nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link active" href="admin-dashboard.html" aria-current="page"><span class="i i-home" aria-hidden="true"></span>داشبورد</a>
+      <a class="nav-link" href="admin-students.html"><span class="i i-users" aria-hidden="true"></span>دانش‌آموزان</a>
+      <a class="nav-link" href="admin-teachers.html"><span class="i i-cap" aria-hidden="true"></span>معلمان</a>
+      <a class="nav-link" href="admin-classes.html"><span class="i i-book" aria-hidden="true"></span>کلاس‌ها و دروس</a>
+      <a class="nav-link" href="admin-grades.html"><span class="i i-clipboard" aria-hidden="true"></span>ثبت نمرات</a>
+      <a class="nav-link" href="admin-attendance.html"><span class="i i-calcheck" aria-hidden="true"></span>حضور و غیاب</a>
+      <a class="nav-link" href="admin-exams.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه امتحانات</a>
+      <a class="nav-link" href="admin-announcements.html"><span class="i i-megaphone" aria-hidden="true"></span>اطلاعیه‌ها</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>داشبورد مدیریت</h1><p>آمار و وضعیت کلی مدرسه</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar ">م</span><span><b>آقای دکتر مرادی</b><small>مدیر مدرسه</small></span></div>
+      </div>
+    </header>
+
+    <main class="content fade-in">
+<section class="hero"><div><small><span class="i i-shield i-sm" aria-hidden="true"></span> مدیریت</small><h2>سلام، به پنل مدیریت خوش آمدید</h2><p>وضعیت امروز مدرسه را در یک نگاه ببینید و کارها را از منوی کناری مدیریت کنید.</p></div><div class="hero-tags"><div class="hero-tag"><b>۹۴٪</b><span>حضور امروز</span></div><div class="hero-tag"><b>۱۸</b><span>کلاس فعال</span></div></div></section><div class="stats"><div class="stat"><span class="ico "><span class="i i-users i-lg" aria-hidden="true"></span></span><div><div class="label">دانش‌آموزان</div><div class="value">۴۸۰</div><div class="note">نفر</div></div></div><div class="stat"><span class="ico teal"><span class="i i-cap i-lg" aria-hidden="true"></span></span><div><div class="label">معلمان</div><div class="value">۳۶</div><div class="note">نفر</div></div></div><div class="stat"><span class="ico amber"><span class="i i-book i-lg" aria-hidden="true"></span></span><div><div class="label">کلاس‌ها</div><div class="value">۱۸</div><div class="note">کلاس</div></div></div><div class="stat"><span class="ico rose"><span class="i i-calendar i-lg" aria-hidden="true"></span></span><div><div class="label">امتحان پیش‌رو</div><div class="value">۷</div><div class="note">مورد</div></div></div></div><div class="grid split mb"><section class="card"><div class="card-head"><h2><span class="i i-chart" aria-hidden="true"></span>میانگین نمرات کلاس‌ها</h2></div><div class="bars"><div class="bar"><b>۱۷٫۲</b><i style="--h:86%"></i></div><div class="bar"><b>۱۶٫۸</b><i style="--h:84%"></i></div><div class="bar"><b>۱۸٫۱</b><i style="--h:90%"></i></div><div class="bar"><b>۱۶٫۱</b><i style="--h:80%"></i></div><div class="bar"><b>۱۵٫۴</b><i style="--h:77%"></i></div><div class="bar"><b>۱۶٫۹</b><i style="--h:84%"></i></div></div><div class="bar-names"><span>هفتم الف</span><span>هفتم ب</span><span>هشتم الف</span><span>هشتم ب</span><span>نهم الف</span><span>نهم ب</span></div></section><section class="card"><div class="card-head"><h2><span class="i i-calcheck" aria-hidden="true"></span>حضور امروز</h2></div><div class="donut-box"><div class="donut" style="--p:94"><b>۹۴٪</b></div><ul class="legend"><li style="--c:var(--accent)">حاضر: ۴۵۱ نفر</li><li style="--c:var(--line)">غایب: ۲۹ نفر</li></ul></div></section></div><div class="grid even-2"><section class="card"><div class="card-head"><h2><span class="i i-clock" aria-hidden="true"></span>آخرین فعالیت‌ها</h2></div><ul class="mini-list"><li><span class="bubble"><span class="i i-calcheck" aria-hidden="true"></span></span><div class="grow"><b>حضور و غیاب هشتم الف ثبت شد</b><small>خانم احمدی، ۱۰ دقیقه پیش</small></div></li><li><span class="bubble"><span class="i i-clipboard" aria-hidden="true"></span></span><div class="grow"><b>نمرات میان‌ترم فارسی ثبت شد</b><small>خانم موسوی، ۱ ساعت پیش</small></div></li><li><span class="bubble"><span class="i i-user" aria-hidden="true"></span></span><div class="grow"><b>دانش‌آموز جدید به نهم ب افزوده شد</b><small>مدیر، دیروز</small></div></li><li><span class="bubble"><span class="i i-megaphone" aria-hidden="true"></span></span><div class="grow"><b>اطلاعیه جلسه اولیا منتشر شد</b><small>مدیر، دیروز</small></div></li></ul></section><section class="card"><div class="card-head"><h2><span class="i i-megaphone" aria-hidden="true"></span>اطلاعیه‌های اخیر</h2></div><ul class="feed"><li><div class="body"><div class="meta"><strong>جلسه اولیا و مربیان</strong><span>۱۴۰۵/۰۸/۲۰</span></div><p>جلسه عمومی اولیا روز چهارشنبه ساعت ۱۶ در سالن اجتماعات مدرسه برگزار می‌شود.</p></div></li><li><div class="body"><div class="meta"><strong>امتحانات میان‌ترم</strong><span>۱۴۰۵/۰۸/۱۵</span></div><p>برنامه امتحانات میان‌ترم از هفته آینده آغاز می‌شود؛ لطفاً فرزندان خود را برای مطالعه همراهی کنید.</p></div></li></ul></section></div>
+    </main>
+  </div>
+
+</body>
+</html>

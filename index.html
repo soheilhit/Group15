@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>ورود به سامانه | Group15</title>
+  <script src="js/app.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="login-page">
+    <section class="login-art" aria-label="معرفی سامانه">
+      <a class="brand" href="index.html"><span class="logo">G15</span><span><b>سامانه مدیریت مدرسه</b><small>Group15</small></span></a>
+      <div>
+        <h1>مدرسه، <span>هوشمند</span> و در دسترس</h1>
+        <p>چهار پنل اختصاصی برای مدیر، معلم، دانش‌آموز و اولیا؛ نمرات، حضور و غیاب، برنامه و اطلاعیه‌ها در یک جا.</p>
+      </div>
+      <div class="panels"><div class="panel-tile"><span class="i i-shield i-lg" aria-hidden="true"></span><div><b>مدیریت</b><small>مدیریت مدرسه</small></div></div><div class="panel-tile"><span class="i i-cap i-lg" aria-hidden="true"></span><div><b>معلم</b><small>کلاس و نمرات</small></div></div><div class="panel-tile"><span class="i i-book i-lg" aria-hidden="true"></span><div><b>دانش‌آموز</b><small>کارنامه و تکالیف</small></div></div><div class="panel-tile"><span class="i i-users i-lg" aria-hidden="true"></span><div><b>اولیا</b><small>پیگیری فرزند</small></div></div></div>
+    </section>
+
+    <section class="login-form-side">
+      <div class="login-top"><button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button></div>
+      <div class="login-card fade-in">
+        <h2>ورود به حساب</h2>
+        <p>پنل خود را انتخاب کنید و وارد شوید.</p>
+        <form data-login action="pages/parent-dashboard.html">
+          <div class="role-pick" role="radiogroup" aria-label="نوع کاربر"><label><input type="radio" name="role" value="admin"><span><span class="i i-shield" aria-hidden="true"></span>مدیریت</span></label><label><input type="radio" name="role" value="teacher"><span><span class="i i-cap" aria-hidden="true"></span>معلم</span></label><label><input type="radio" name="role" value="student"><span><span class="i i-book" aria-hidden="true"></span>دانش‌آموز</span></label><label><input type="radio" name="role" value="parent" checked><span><span class="i i-users" aria-hidden="true"></span>اولیا</span></label></div>
+          <div class="field"><label for="u">نام کاربری</label><input id="u" name="u" type="text" placeholder="نام کاربری" autocomplete="username"></div>
+          <div class="field"><label for="p">رمز عبور</label><input id="p" name="p" type="password" placeholder="••••••••" autocomplete="current-password"></div>
+          <button class="btn" type="submit"><span class="i i-lock i-sm" aria-hidden="true"></span> ورود به پنل</button>
+        </form>
+        <div class="login-note"><span class="i i-info i-sm" aria-hidden="true"></span><span>این نسخه نمایشی است؛ نام کاربری و رمز دلخواه پذیرفته می‌شود.</span></div>
+        <noscript><div class="noscript-links"><a class="btn btn-ghost btn-sm" href="pages/admin-dashboard.html">مدیریت</a><a class="btn btn-ghost btn-sm" href="pages/teacher-dashboard.html">معلم</a><a class="btn btn-ghost btn-sm" href="pages/student-dashboard.html">دانش‌آموز</a><a class="btn btn-ghost btn-sm" href="pages/parent-dashboard.html">اولیا</a></div></noscript>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

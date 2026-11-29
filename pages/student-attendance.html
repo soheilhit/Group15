@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>حضور و غیاب | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="role-student">
+
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="student-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل دانش‌آموز</small></span>
+    </a>
+    <nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link" href="student-dashboard.html"><span class="i i-home" aria-hidden="true"></span>صفحه اول</a>
+      <a class="nav-link" href="student-report-card.html"><span class="i i-chart" aria-hidden="true"></span>کارنامه</a>
+      <a class="nav-link" href="student-schedule.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه هفتگی</a>
+      <a class="nav-link" href="student-homework.html"><span class="i i-file" aria-hidden="true"></span>تکالیف</a>
+      <a class="nav-link active" href="student-attendance.html" aria-current="page"><span class="i i-calcheck" aria-hidden="true"></span>حضور و غیاب</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>حضور و غیاب</h1><p>وضعیت حضور شما در ماه جاری</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar a3">ع</span><span><b>علی رضایی</b><small>هشتم الف</small></span></div>
+      </div>
+    </header>
+
+    <main class="content fade-in">
+<div class="stats"><div class="stat"><span class="ico teal"><span class="i i-calcheck i-lg" aria-hidden="true"></span></span><div><div class="label">روزهای حاضر (آبان)</div><div class="value">۱۲</div><div class="note">روز</div></div></div><div class="stat"><span class="ico rose"><span class="i i-x i-lg" aria-hidden="true"></span></span><div><div class="label">غیبت در آبان</div><div class="value">۲</div><div class="note">روز</div></div></div><div class="stat"><span class="ico amber"><span class="i i-clock i-lg" aria-hidden="true"></span></span><div><div class="label">تأخیر در آبان</div><div class="value">۱</div><div class="note">مورد</div></div></div></div><div class="grid split"><section class="card"><div class="card-head"><h2><span class="i i-calcheck" aria-hidden="true"></span>تقویم حضور - آبان ۱۴۰۵</h2></div><div class="cal"><div class="dow"><span class="full">شنبه</span><span class="short" aria-hidden="true">ش</span></div><div class="dow"><span class="full">یکشنبه</span><span class="short" aria-hidden="true">ی</span></div><div class="dow"><span class="full">دوشنبه</span><span class="short" aria-hidden="true">د</span></div><div class="dow"><span class="full">سه‌شنبه</span><span class="short" aria-hidden="true">س</span></div><div class="dow"><span class="full">چهارشنبه</span><span class="short" aria-hidden="true">چ</span></div><div class="dow"><span class="full">پنجشنبه</span><span class="short" aria-hidden="true">پ</span></div><div class="dow"><span class="full">جمعه</span><span class="short" aria-hidden="true">ج</span></div><div class="day blank"></div><div class="day blank"></div><div class="day blank"></div><div class="day blank"></div><div class="day blank"></div><div class="day blank"></div><div class="day off">۱</div><div class="day absent">۲</div><div class="day present">۳</div><div class="day present">۴</div><div class="day present">۵</div><div class="day present">۶</div><div class="day off">۷</div><div class="day off">۸</div><div class="day late">۹</div><div class="day present">۱۰</div><div class="day present">۱۱</div><div class="day absent">۱۲</div><div class="day present">۱۳</div><div class="day off">۱۴</div><div class="day off">۱۵</div><div class="day present">۱۶</div><div class="day present">۱۷</div><div class="day present">۱۸</div><div class="day present">۱۹</div><div class="day present today">۲۰</div><div class="day off">۲۱</div><div class="day off">۲۲</div><div class="day future">۲۳</div><div class="day future">۲۴</div><div class="day future">۲۵</div><div class="day future">۲۶</div><div class="day future">۲۷</div><div class="day off">۲۸</div><div class="day off">۲۹</div><div class="day future">۳۰</div></div><ul class="legend" style="display:flex;gap:18px;flex-wrap:wrap;margin-top:16px"><li style="--c:var(--good-fg)">حاضر</li><li style="--c:var(--warn-fg)">تأخیر</li><li style="--c:var(--bad-fg)">غایب</li><li style="--c:var(--line)">تعطیل / آینده</li></ul></section><section class="card"><div class="card-head"><h2><span class="i i-clock" aria-hidden="true"></span>آخرین موارد</h2></div><ul class="mini-list"><li><span class="time-pill">۱۴۰۵/۰۸/۰۲</span><div class="grow"><b>غیبت</b><small>درس فارسی</small></div><span class="badge bad">غیرموجه</span></li><li><span class="time-pill">۱۴۰۵/۰۸/۰۹</span><div class="grow"><b>تأخیر</b><small>درس انگلیسی</small></div><span class="badge warn">ثبت شده</span></li><li><span class="time-pill">۱۴۰۵/۰۸/۱۲</span><div class="grow"><b>غیبت</b><small>درس عربی</small></div><span class="badge bad">غیرموجه</span></li></ul></section></div>
+    </main>
+  </div>
+
+</body>
+</html>

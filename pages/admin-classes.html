@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>کلاس‌ها و دروس | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="role-admin">
+
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="admin-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل مدیریت</small></span>
+    </a>
+    <nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link" href="admin-dashboard.html"><span class="i i-home" aria-hidden="true"></span>داشبورد</a>
+      <a class="nav-link" href="admin-students.html"><span class="i i-users" aria-hidden="true"></span>دانش‌آموزان</a>
+      <a class="nav-link" href="admin-teachers.html"><span class="i i-cap" aria-hidden="true"></span>معلمان</a>
+      <a class="nav-link active" href="admin-classes.html" aria-current="page"><span class="i i-book" aria-hidden="true"></span>کلاس‌ها و دروس</a>
+      <a class="nav-link" href="admin-grades.html"><span class="i i-clipboard" aria-hidden="true"></span>ثبت نمرات</a>
+      <a class="nav-link" href="admin-attendance.html"><span class="i i-calcheck" aria-hidden="true"></span>حضور و غیاب</a>
+      <a class="nav-link" href="admin-exams.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه امتحانات</a>
+      <a class="nav-link" href="admin-announcements.html"><span class="i i-megaphone" aria-hidden="true"></span>اطلاعیه‌ها</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>کلاس‌ها و دروس</h1><p>مدیریت کلاس‌ها و دروس مدرسه</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar ">م</span><span><b>آقای دکتر مرادی</b><small>مدیر مدرسه</small></span></div>
+      </div>
+    </header>
+
+    <main class="content fade-in">
+<div class="grid split"><section class="card"><div class="card-head"><h2><span class="i i-book" aria-hidden="true"></span>کلاس‌ها</h2></div><div class="toolbar"><div></div><a class="btn" href="#add-class"><span class="i i-plus i-sm" aria-hidden="true"></span> افزودن کلاس</a></div><div class="table-wrap"><table><thead><tr><th>کلاس</th><th>تعداد دانش‌آموز</th><th>معلم راهنما</th><th>وضعیت</th></tr></thead><tbody><tr><td><div class="person"><span class="avatar a2">ه</span><div><b>هفتم الف</b><small>کلاس ۱۰۱</small></div></div></td><td>۲۸ نفر</td><td>خانم موسوی</td><td><span class="badge good">فعال</span></td></tr><tr><td><div class="person"><span class="avatar a3">ه</span><div><b>هفتم ب</b><small>کلاس ۱۰۲</small></div></div></td><td>۲۶ نفر</td><td>آقای نوری</td><td><span class="badge good">فعال</span></td></tr><tr><td><div class="person"><span class="avatar a4">ه</span><div><b>هشتم الف</b><small>کلاس ۲۰۱</small></div></div></td><td>۳۰ نفر</td><td>خانم احمدی</td><td><span class="badge good">فعال</span></td></tr><tr><td><div class="person"><span class="avatar a5">ه</span><div><b>هشتم ب</b><small>کلاس ۲۰۲</small></div></div></td><td>۲۷ نفر</td><td>آقای کریمی</td><td><span class="badge good">فعال</span></td></tr><tr><td><div class="person"><span class="avatar a2">ن</span><div><b>نهم الف</b><small>کلاس ۳۰۱</small></div></div></td><td>۲۹ نفر</td><td>خانم صادقی</td><td><span class="badge good">فعال</span></td></tr><tr><td><div class="person"><span class="avatar a3">ن</span><div><b>نهم ب</b><small>کلاس ۳۰۲</small></div></div></td><td>۲۵ نفر</td><td>آقای حسینی</td><td><span class="badge good">فعال</span></td></tr></tbody></table></div></section><section class="card"><div class="card-head"><h2><span class="i i-file" aria-hidden="true"></span>دروس</h2></div><div class="table-wrap"><table><thead><tr><th>درس</th><th>ساعت</th></tr></thead><tbody><tr><td><span class="sub c-math" style="display:inline-block;min-width:150px">ریاضی</span></td><td>۴ ساعت در هفته</td></tr><tr><td><span class="sub c-sci" style="display:inline-block;min-width:150px">علوم تجربی</span></td><td>۴ ساعت در هفته</td></tr><tr><td><span class="sub c-per" style="display:inline-block;min-width:150px">فارسی</span></td><td>۵ ساعت در هفته</td></tr><tr><td><span class="sub c-ara" style="display:inline-block;min-width:150px">عربی</span></td><td>۲ ساعت در هفته</td></tr><tr><td><span class="sub c-eng" style="display:inline-block;min-width:150px">انگلیسی</span></td><td>۳ ساعت در هفته</td></tr><tr><td><span class="sub c-soc" style="display:inline-block;min-width:150px">مطالعات اجتماعی</span></td><td>۲ ساعت در هفته</td></tr><tr><td><span class="sub c-qur" style="display:inline-block;min-width:150px">قرآن</span></td><td>۲ ساعت در هفته</td></tr><tr><td><span class="sub c-pe" style="display:inline-block;min-width:150px">تربیت بدنی</span></td><td>۱ ساعت در هفته</td></tr></tbody></table></div></section></div>
+    </main>
+  </div>
+<div class="modal" id="add-class" role="dialog" aria-modal="true" aria-label="افزودن کلاس"><a class="modal-bg" href="#" aria-label="بستن"></a><div class="modal-card"><a class="icon-btn modal-close" href="#" aria-label="بستن"><span class="i i-x" aria-hidden="true"></span></a><h2>افزودن کلاس</h2><p>اطلاعات کلاس جدید را وارد کنید.</p><form data-demo="کلاس ذخیره شد (نمایشی)"><div class="form-grid"><div class="field"><label for="n">نام کلاس</label><input id="n" name="n" type="text" placeholder="" required></div><div class="field"><label for="r">شماره کلاس</label><input id="r" name="r" type="text" placeholder="" ></div><div class="field"><label for="t">معلم راهنما</label><select id="t" name="t"><option>خانم احمدی</option><option>آقای کریمی</option><option>خانم موسوی</option><option>آقای حسینی</option><option>خانم صادقی</option><option>آقای نوری</option><option>آقای رحیمی</option><option>آقای فرهادی</option></select></div><div class="field"><label for="c">ظرفیت</label><input id="c" name="c" type="number" placeholder="" ></div></div><div class="form-actions"><button class="btn" type="submit">ذخیره</button><a class="btn btn-ghost" href="#">انصراف</a></div></form></div></div>
+</body>
+</html>

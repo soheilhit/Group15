@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>اطلاعیه‌ها | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="role-admin">
+
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="admin-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل مدیریت</small></span>
+    </a>
+    <nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link" href="admin-dashboard.html"><span class="i i-home" aria-hidden="true"></span>داشبورد</a>
+      <a class="nav-link" href="admin-students.html"><span class="i i-users" aria-hidden="true"></span>دانش‌آموزان</a>
+      <a class="nav-link" href="admin-teachers.html"><span class="i i-cap" aria-hidden="true"></span>معلمان</a>
+      <a class="nav-link" href="admin-classes.html"><span class="i i-book" aria-hidden="true"></span>کلاس‌ها و دروس</a>
+      <a class="nav-link" href="admin-grades.html"><span class="i i-clipboard" aria-hidden="true"></span>ثبت نمرات</a>
+      <a class="nav-link" href="admin-attendance.html"><span class="i i-calcheck" aria-hidden="true"></span>حضور و غیاب</a>
+      <a class="nav-link" href="admin-exams.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه امتحانات</a>
+      <a class="nav-link active" href="admin-announcements.html" aria-current="page"><span class="i i-megaphone" aria-hidden="true"></span>اطلاعیه‌ها</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>اطلاعیه‌ها</h1><p>انتشار اطلاعیه برای دانش‌آموزان، اولیا و معلمان</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar ">م</span><span><b>آقای دکتر مرادی</b><small>مدیر مدرسه</small></span></div>
+      </div>
+    </header>
+
+    <main class="content fade-in">
+<section class="card"><div class="card-head"><h2><span class="i i-plus" aria-hidden="true"></span>اطلاعیه جدید</h2></div><form data-demo="اطلاعیه منتشر شد (نمایشی)"><div class="form-grid"><div class="field full"><label for="t">عنوان</label><input id="t" name="t" type="text" placeholder="" required></div><div class="field"><label for="a">مخاطب</label><select id="a" name="a"><option>همه</option><option>دانش‌آموزان</option><option>اولیا</option><option>معلمان</option></select></div><div class="field full"><label for="m">متن اطلاعیه</label><textarea id="m" name="m" placeholder="متن اطلاعیه را بنویسید..." required></textarea></div></div><div class="form-actions"><button class="btn" type="submit"><span class="i i-megaphone i-sm" aria-hidden="true"></span> انتشار اطلاعیه</button></div></form></section><section class="card"><div class="card-head"><h2><span class="i i-megaphone" aria-hidden="true"></span>اطلاعیه‌های منتشرشده</h2></div><ul class="feed"><li><div class="body"><div class="meta"><strong>جلسه اولیا و مربیان</strong><span>۱۴۰۵/۰۸/۲۰</span></div><p>جلسه عمومی اولیا روز چهارشنبه ساعت ۱۶ در سالن اجتماعات مدرسه برگزار می‌شود.</p></div></li><li><div class="body"><div class="meta"><strong>امتحانات میان‌ترم</strong><span>۱۴۰۵/۰۸/۱۵</span></div><p>برنامه امتحانات میان‌ترم از هفته آینده آغاز می‌شود؛ لطفاً فرزندان خود را برای مطالعه همراهی کنید.</p></div></li><li><div class="body"><div class="meta"><strong>اردوی علمی</strong><span>۱۴۰۵/۰۸/۱۰</span></div><p>ثبت‌نام اردوی بازدید از موزه علوم تا پایان این هفته انجام می‌شود.</p></div></li></ul></section>
+    </main>
+  </div>
+
+</body>
+</html>

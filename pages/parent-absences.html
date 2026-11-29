@@ -2,64 +2,46 @@
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>غیبت‌ها و تأخیرها | پنل اولیا - Group15</title>
-  <!-- وقتی سهیل style.css را آماده کرد، خط زیر را از حالت کامنت دربیاور -->
-  <!-- <link rel="stylesheet" href="../css/style.css"> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>غیبت‌ها | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/parent.css">
 </head>
-<body>
+<body class="role-parent">
 
-  <aside class="sidebar">
-    <div class="brand">
-      <h2>سامانه مدیریت مدرسه</h2>
-      <span>پنل اولیا</span>
-    </div>
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="parent-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل اولیا</small></span>
+    </a>
     <nav>
-      <ul>
-          <li><a href="parent-dashboard.html">صفحه اول</a></li>
-          <li><a href="parent-grades.html">نمرات فرزند</a></li>
-          <li><a href="parent-absences.html" class="active">غیبت‌ها</a></li>
-          <li><a href="parent-schedule.html">برنامه و تکالیف</a></li>
-          <li><a href="parent-messages.html">پیام به مدرسه</a></li>
-      </ul>
-    </nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link" href="parent-dashboard.html"><span class="i i-home" aria-hidden="true"></span>صفحه اول</a>
+      <a class="nav-link" href="parent-grades.html"><span class="i i-chart" aria-hidden="true"></span>نمرات فرزند</a>
+      <a class="nav-link active" href="parent-absences.html" aria-current="page"><span class="i i-calcheck" aria-hidden="true"></span>غیبت‌ها</a>
+      <a class="nav-link" href="parent-schedule.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه و تکالیف</a>
+      <a class="nav-link" href="parent-messages.html"><span class="i i-message" aria-hidden="true"></span>پیام به مدرسه</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
   </aside>
 
   <div class="main">
     <header class="topbar">
-      <h1>غیبت‌ها و تأخیرها</h1>
-      <div class="user">ولی گرامی: آقای محمد رضایی</div>
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>غیبت‌ها</h1><p>سوابق غیبت و تأخیر علی رضایی</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar a4">م</span><span><b>آقای محمد رضایی</b><small>ولی گرامی</small></span></div>
+      </div>
     </header>
 
-    <main class="content">
-      <section class="stats">
-        <div class="stat"><div class="label">کل غیبت‌ها</div><div class="value">۳</div><div class="note">روز</div></div>
-        <div class="stat"><div class="label">کل تأخیرها</div><div class="value">۲</div><div class="note">مورد</div></div>
-        <div class="stat"><div class="label">غیبت موجه</div><div class="value">۱</div><div class="note">مورد</div></div>
-        <div class="stat"><div class="label">غیبت غیرموجه</div><div class="value">۲</div><div class="note">مورد</div></div>
-      </section>
-
-      <section class="card">
-        <h2>لیست غیبت و تأخیر</h2>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr><th>ردیف</th><th>تاریخ</th><th>نوع</th><th>درس</th><th>وضعیت</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>۱</td><td>۱۴۰۵/۰۷/۰۵</td><td>غیبت</td><td>ریاضی</td><td><span class="badge good">موجه</span></td></tr>
-              <tr><td>۲</td><td>۱۴۰۵/۰۷/۱۸</td><td>تأخیر</td><td>علوم تجربی</td><td><span class="badge warn">ثبت شده</span></td></tr>
-              <tr><td>۳</td><td>۱۴۰۵/۰۸/۰۲</td><td>غیبت</td><td>فارسی</td><td><span class="badge bad">غیرموجه</span></td></tr>
-              <tr><td>۴</td><td>۱۴۰۵/۰۸/۰۹</td><td>تأخیر</td><td>انگلیسی</td><td><span class="badge warn">ثبت شده</span></td></tr>
-              <tr><td>۵</td><td>۱۴۰۵/۰۸/۱۲</td><td>غیبت</td><td>عربی</td><td><span class="badge bad">غیرموجه</span></td></tr>
-            </tbody>
-            <tfoot>
-              <tr><td colspan="5">جمع: ۳ غیبت و ۲ تأخیر</td></tr>
-            </tfoot>
-          </table>
-        </div>
-      </section>
+    <main class="content fade-in">
+<div class="stats"><div class="stat"><span class="ico rose"><span class="i i-calcheck i-lg" aria-hidden="true"></span></span><div><div class="label">کل غیبت‌ها</div><div class="value">۳</div><div class="note">روز</div></div></div><div class="stat"><span class="ico amber"><span class="i i-clock i-lg" aria-hidden="true"></span></span><div><div class="label">کل تأخیرها</div><div class="value">۲</div><div class="note">مورد</div></div></div><div class="stat"><span class="ico teal"><span class="i i-shield i-lg" aria-hidden="true"></span></span><div><div class="label">غیبت موجه</div><div class="value">۱</div><div class="note">مورد</div></div></div><div class="stat"><span class="ico rose"><span class="i i-x i-lg" aria-hidden="true"></span></span><div><div class="label">غیبت غیرموجه</div><div class="value">۲</div><div class="note">مورد</div></div></div></div><section class="card"><div class="card-head"><h2><span class="i i-calcheck" aria-hidden="true"></span>لیست غیبت و تأخیر</h2></div><div class="table-wrap"><table><thead><tr><th>ردیف</th><th>تاریخ</th><th>نوع</th><th>درس</th><th>وضعیت</th></tr></thead><tbody><tr><td>۱</td><td>۱۴۰۵/۰۷/۰۵</td><td>غیبت</td><td>ریاضی</td><td><span class="badge good">موجه</span></td></tr><tr><td>۲</td><td>۱۴۰۵/۰۷/۱۸</td><td>تأخیر</td><td>علوم تجربی</td><td><span class="badge warn">ثبت شده</span></td></tr><tr><td>۳</td><td>۱۴۰۵/۰۸/۰۲</td><td>غیبت</td><td>فارسی</td><td><span class="badge bad">غیرموجه</span></td></tr><tr><td>۴</td><td>۱۴۰۵/۰۸/۰۹</td><td>تأخیر</td><td>انگلیسی</td><td><span class="badge warn">ثبت شده</span></td></tr><tr><td>۵</td><td>۱۴۰۵/۰۸/۱۲</td><td>غیبت</td><td>عربی</td><td><span class="badge bad">غیرموجه</span></td></tr></tbody><tfoot><tr><td colspan="5">جمع: ۳ غیبت و ۲ تأخیر</td></tr></tfoot></table></div></section>
     </main>
   </div>
 

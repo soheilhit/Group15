@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>ثبت تکالیف | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="role-teacher">
+
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="teacher-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل معلم</small></span>
+    </a>
+    <nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link" href="teacher-dashboard.html"><span class="i i-home" aria-hidden="true"></span>صفحه اول</a>
+      <a class="nav-link" href="teacher-classes.html"><span class="i i-book" aria-hidden="true"></span>کلاس‌های من</a>
+      <a class="nav-link" href="teacher-grades.html"><span class="i i-clipboard" aria-hidden="true"></span>ثبت نمرات</a>
+      <a class="nav-link" href="teacher-attendance.html"><span class="i i-calcheck" aria-hidden="true"></span>حضور و غیاب</a>
+      <a class="nav-link active" href="teacher-homework.html" aria-current="page"><span class="i i-file" aria-hidden="true"></span>ثبت تکالیف</a>
+      <a class="nav-link" href="teacher-schedule.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه تدریس</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>ثبت تکالیف</h1><p>تعریف تکلیف جدید برای کلاس‌ها</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar a2">ا</span><span><b>خانم احمدی</b><small>معلم ریاضی</small></span></div>
+      </div>
+    </header>
+
+    <main class="content fade-in">
+<section class="card"><div class="card-head"><h2><span class="i i-plus" aria-hidden="true"></span>تکلیف جدید</h2></div><form data-demo="تکلیف ثبت شد (نمایشی)"><div class="form-grid"><div class="field"><label for="title">عنوان تکلیف</label><input id="title" name="title" type="text" placeholder="مثلاً: تمرین‌های صفحه ۶۰" required></div><div class="field"><label for="cls">کلاس</label><select id="cls" name="cls"><option>هشتم الف</option><option>هشتم ب</option><option>هفتم الف</option></select></div><div class="field"><label for="due">مهلت تحویل</label><input id="due" name="due" type="text" placeholder="۱۴۰۵/۰۸/۲۵" required></div><div class="field"><label for="sub">درس</label><select id="sub" name="sub"><option>ریاضی</option></select></div><div class="field full"><label for="desc">توضیحات</label><textarea id="desc" name="desc" placeholder="توضیح تکلیف را بنویسید..." required></textarea></div></div><div class="form-actions"><button class="btn" type="submit"><span class="i i-plus i-sm" aria-hidden="true"></span> ثبت تکلیف</button></div></form></section><section class="card"><div class="card-head"><h2><span class="i i-file" aria-hidden="true"></span>تکالیف ثبت‌شده</h2></div><div class="table-wrap"><table><thead><tr><th>عنوان</th><th>کلاس</th><th>مهلت</th><th>وضعیت</th></tr></thead><tbody><tr><td>ریاضی - تمرین‌های صفحه ۵۴</td><td>هشتم الف</td><td>۱۴۰۵/۰۸/۲۰</td><td><span class="badge warn">فعال</span></td></tr><tr><td>ریاضی - حل مسئله فصل ۴</td><td>هشتم ب</td><td>۱۴۰۵/۰۸/۲۲</td><td><span class="badge warn">فعال</span></td></tr><tr><td>ریاضی - تمرین هندسه</td><td>هفتم الف</td><td>۱۴۰۵/۰۸/۱۰</td><td><span class="badge good">تحویل شد</span></td></tr></tbody></table></div></section>
+    </main>
+  </div>
+
+</body>
+</html>

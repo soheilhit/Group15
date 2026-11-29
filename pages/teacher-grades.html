@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>ثبت نمرات | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="role-teacher">
+
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="teacher-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل معلم</small></span>
+    </a>
+    <nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link" href="teacher-dashboard.html"><span class="i i-home" aria-hidden="true"></span>صفحه اول</a>
+      <a class="nav-link" href="teacher-classes.html"><span class="i i-book" aria-hidden="true"></span>کلاس‌های من</a>
+      <a class="nav-link active" href="teacher-grades.html" aria-current="page"><span class="i i-clipboard" aria-hidden="true"></span>ثبت نمرات</a>
+      <a class="nav-link" href="teacher-attendance.html"><span class="i i-calcheck" aria-hidden="true"></span>حضور و غیاب</a>
+      <a class="nav-link" href="teacher-homework.html"><span class="i i-file" aria-hidden="true"></span>ثبت تکالیف</a>
+      <a class="nav-link" href="teacher-schedule.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه تدریس</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>ثبت نمرات</h1><p>ثبت نمره دانش‌آموزان کلاس</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar a2">ا</span><span><b>خانم احمدی</b><small>معلم ریاضی</small></span></div>
+      </div>
+    </header>
+
+    <main class="content fade-in">
+<section class="card"><div class="card-head"><h2><span class="i i-clipboard" aria-hidden="true"></span>ثبت نمرات درس ریاضی</h2></div><form data-demo="نمرات ذخیره شد (نمایشی)"><div class="toolbar"><div class="form-grid" style="flex:1;max-width:520px;grid-template-columns:1fr 1fr"><div class="field"><label for="cls">کلاس</label><select id="cls" name="cls"><option>هشتم الف</option><option>هشتم ب</option><option>هفتم الف</option></select></div><div class="field"><label for="exam">آزمون</label><select id="exam" name="exam"><option>میان‌ترم</option><option>مستمر ۱</option><option>مستمر ۲</option></select></div></div></div><div class="table-wrap"><table><thead><tr><th>#</th><th>دانش‌آموز</th><th>نمره (از ۲۰)</th></tr></thead><tbody><tr><td>۱</td><td><div class="person"><span class="avatar a2">ع</span><div><b>علی محمدی</b><small></small></div></div></td><td><input class="grade-input" type="number" min="0" max="20" step="0.25" value="18.5" aria-label="نمره علی محمدی"></td></tr><tr><td>۲</td><td><div class="person"><span class="avatar a3">س</span><div><b>سارا فرهادی</b><small></small></div></div></td><td><input class="grade-input" type="number" min="0" max="20" step="0.25" value="17" aria-label="نمره سارا فرهادی"></td></tr><tr><td>۳</td><td><div class="person"><span class="avatar a4">ا</span><div><b>امیرحسین جعفری</b><small></small></div></div></td><td><input class="grade-input" type="number" min="0" max="20" step="0.25" value="19.25" aria-label="نمره امیرحسین جعفری"></td></tr><tr><td>۴</td><td><div class="person"><span class="avatar a5">ز</span><div><b>زهرا حسینی</b><small></small></div></div></td><td><input class="grade-input" type="number" min="0" max="20" step="0.25" value="15.5" aria-label="نمره زهرا حسینی"></td></tr><tr><td>۵</td><td><div class="person"><span class="avatar a2">م</span><div><b>مهدی موسوی</b><small></small></div></div></td><td><input class="grade-input" type="number" min="0" max="20" step="0.25" value="16" aria-label="نمره مهدی موسوی"></td></tr><tr><td>۶</td><td><div class="person"><span class="avatar a3">ن</span><div><b>نگین کریمی</b><small></small></div></div></td><td><input class="grade-input" type="number" min="0" max="20" step="0.25" value="20" aria-label="نمره نگین کریمی"></td></tr><tr><td>۷</td><td><div class="person"><span class="avatar a4">پ</span><div><b>پارسا رحیمی</b><small></small></div></div></td><td><input class="grade-input" type="number" min="0" max="20" step="0.25" value="14.75" aria-label="نمره پارسا رحیمی"></td></tr><tr><td>۸</td><td><div class="person"><span class="avatar a5">ا</span><div><b>الینا رضایی</b><small></small></div></div></td><td><input class="grade-input" type="number" min="0" max="20" step="0.25" value="17.5" aria-label="نمره الینا رضایی"></td></tr></tbody></table></div><div class="form-actions"><button class="btn" type="submit"><span class="i i-check i-sm" aria-hidden="true"></span> ذخیره نمرات</button></div></form></section>
+    </main>
+  </div>
+
+</body>
+</html>

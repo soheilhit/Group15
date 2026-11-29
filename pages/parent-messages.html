@@ -2,69 +2,46 @@
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>پیام به مدرسه | پنل اولیا - Group15</title>
-  <!-- وقتی سهیل style.css را آماده کرد، خط زیر را از حالت کامنت دربیاور -->
-  <!-- <link rel="stylesheet" href="../css/style.css"> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>پیام به مدرسه | Group15</title>
+  <script src="../js/app.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/parent.css">
 </head>
-<body>
+<body class="role-parent">
 
-  <aside class="sidebar">
-    <div class="brand">
-      <h2>سامانه مدیریت مدرسه</h2>
-      <span>پنل اولیا</span>
-    </div>
+  <div class="overlay" data-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="منوی اصلی">
+    <a class="brand" href="parent-dashboard.html">
+      <span class="logo">G15</span>
+      <span><b>سامانه مدیریت مدرسه</b><small>پنل اولیا</small></span>
+    </a>
     <nav>
-      <ul>
-          <li><a href="parent-dashboard.html">صفحه اول</a></li>
-          <li><a href="parent-grades.html">نمرات فرزند</a></li>
-          <li><a href="parent-absences.html">غیبت‌ها</a></li>
-          <li><a href="parent-schedule.html">برنامه و تکالیف</a></li>
-          <li><a href="parent-messages.html" class="active">پیام به مدرسه</a></li>
-      </ul>
-    </nav>
+      <div class="nav-label">منو</div>
+      <a class="nav-link" href="parent-dashboard.html"><span class="i i-home" aria-hidden="true"></span>صفحه اول</a>
+      <a class="nav-link" href="parent-grades.html"><span class="i i-chart" aria-hidden="true"></span>نمرات فرزند</a>
+      <a class="nav-link" href="parent-absences.html"><span class="i i-calcheck" aria-hidden="true"></span>غیبت‌ها</a>
+      <a class="nav-link" href="parent-schedule.html"><span class="i i-calendar" aria-hidden="true"></span>برنامه و تکالیف</a>
+      <a class="nav-link active" href="parent-messages.html" aria-current="page"><span class="i i-message" aria-hidden="true"></span>پیام به مدرسه</a>
+      </nav>
+    <div class="side-foot">
+      <a class="nav-link" href="../index.html"><span class="i i-logout" aria-hidden="true"></span> خروج از حساب</a>
+    </div>
   </aside>
 
   <div class="main">
     <header class="topbar">
-      <h1>پیام به مدرسه</h1>
-      <div class="user">ولی گرامی: آقای محمد رضایی</div>
+      <button class="icon-btn menu-btn" type="button" data-menu aria-label="باز کردن منو"><span class="i i-menu" aria-hidden="true"></span></button>
+      <div class="page-title"><h1>پیام به مدرسه</h1><p>ارتباط مستقیم با مدرسه</p></div>
+      <div class="top-actions">
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="تغییر تم روشن و تیره" title="تغییر تم"><span class="i i-moon" aria-hidden="true"></span><span class="i i-sun" aria-hidden="true"></span></button>
+        <div class="user-chip"><span class="avatar a4">م</span><span><b>آقای محمد رضایی</b><small>ولی گرامی</small></span></div>
+      </div>
     </header>
 
-    <main class="content">
-      <section class="card">
-        <h2>ارسال پیام جدید</h2>
-        <form action="#" method="post">
-          <div class="form-group">
-            <label for="subject">موضوع</label>
-            <input type="text" id="subject" name="subject" placeholder="موضوع پیام را بنویسید" required>
-          </div>
-          <div class="form-group">
-            <label for="message">متن پیام</label>
-            <textarea id="message" name="message" placeholder="متن پیام خود را اینجا بنویسید..." required></textarea>
-          </div>
-          <button type="submit" class="btn">ارسال</button>
-        </form>
-      </section>
-
-      <section class="card">
-        <h2>پیام‌های ارسال‌شده</h2>
-        <ul class="message-list">
-          <li>
-            <div class="meta"><strong>درخواست جلسه با مشاور</strong><span>۱۴۰۵/۰۸/۱۰ <span class="badge good">پاسخ داده شد</span></span></div>
-            <p>برای بررسی وضعیت تحصیلی فرزندم، خواهشمندم زمانی برای ملاقات با مشاور مدرسه تعیین فرمایید.</p>
-          </li>
-          <li>
-            <div class="meta"><strong>اطلاع از غیبت موجه</strong><span>۱۴۰۵/۰۷/۰۶ <span class="badge good">پاسخ داده شد</span></span></div>
-            <p>فرزندم به علت بیماری روز گذشته غایب بود؛ گواهی پزشکی تحویل داده خواهد شد.</p>
-          </li>
-          <li>
-            <div class="meta"><strong>سؤال درباره امتحان میان‌ترم</strong><span>۱۴۰۵/۰۸/۱۴ <span class="badge warn">در انتظار پاسخ</span></span></div>
-            <p>لطفاً محدوده دقیق دروس امتحان میان‌ترم ریاضی را اعلام کنید.</p>
-          </li>
-        </ul>
-      </section>
+    <main class="content fade-in">
+<section class="card"><div class="card-head"><h2><span class="i i-message" aria-hidden="true"></span>ارسال پیام جدید</h2></div><form action="#" method="post" data-demo="پیام شما برای مدرسه ارسال شد (نمایشی)"><div class="form-grid"><div class="field full"><label for="subject">موضوع</label><input id="subject" name="subject" type="text" placeholder="موضوع پیام را بنویسید" required></div><div class="field full"><label for="message">متن پیام</label><textarea id="message" name="message" placeholder="متن پیام خود را اینجا بنویسید..." required></textarea></div></div><div class="form-actions"><button class="btn" type="submit"><span class="i i-message i-sm" aria-hidden="true"></span> ارسال پیام</button></div></form></section><section class="card"><div class="card-head"><h2><span class="i i-file" aria-hidden="true"></span>پیام‌های ارسال‌شده</h2></div><ul class="feed thread"><li><div class="body"><div class="meta"><strong>درخواست جلسه با مشاور</strong><span>۱۴۰۵/۰۸/۱۰ <span class="badge good">پاسخ داده شد</span></span></div><p>برای بررسی وضعیت تحصیلی فرزندم، خواهشمندم زمانی برای ملاقات با مشاور مدرسه تعیین فرمایید.</p><div class="reply">پاسخ مدرسه: جلسه روز دوشنبه ساعت ۱۰ در دفتر مشاور تعیین شد.</div></div></li><li><div class="body"><div class="meta"><strong>اطلاع از غیبت موجه</strong><span>۱۴۰۵/۰۷/۰۶ <span class="badge good">پاسخ داده شد</span></span></div><p>فرزندم به علت بیماری روز گذشته غایب بود؛ گواهی پزشکی تحویل داده خواهد شد.</p><div class="reply">پاسخ مدرسه: غیبت موجه ثبت شد.</div></div></li><li><div class="body"><div class="meta"><strong>سؤال درباره امتحان میان‌ترم</strong><span>۱۴۰۵/۰۸/۱۴ <span class="badge warn">در انتظار پاسخ</span></span></div><p>لطفاً محدوده دقیق دروس امتحان میان‌ترم ریاضی را اعلام کنید.</p></div></li></ul></section>
     </main>
   </div>
 
